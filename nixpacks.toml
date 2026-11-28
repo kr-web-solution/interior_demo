@@ -1,8 +1,9 @@
 [variables]
 NIXPACKS_NODE_VERSION = "22"
+NODE_OPTIONS = "--dns-result-order=ipv4first"
 
 [phases.install]
-cmds = ["npm ci --include=dev"]
+cmds = ["npm ci --include=dev --no-audit --no-fund"]
 
 [phases.build]
 cmds = ["npm run build"]
