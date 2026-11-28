@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+:root {
+  /* Heaven Interiors Default Modern Organic Luxury Tokens */
+  --brand-primary: #303831;
+  --brand-secondary: #A0A894;
+  --brand-accent: #B18C62;
+  --brand-bg: #F7F5F0;
+  --brand-surface: #E6DED1;
+  --brand-text: #252923;
+  --brand-muted: #777D75;
+  --brand-border: #E7E5DF;
+
+  /* Admin Dashboard Tokens */
+  --admin-bg: #F5F6F3;
+  --admin-sidebar: #FFFFFF;
+  --admin-card: #FFFFFF;
+  --admin-primary-btn: #465747;
+  --admin-active-nav: #E9EEE7;
+  --admin-border: #E5E8E2;
+
+  /* Font variables overridden dynamically by next/font */
+  --font-heading: var(--font-playfair), Georgia, serif;
+  --font-body: var(--font-dm-sans), system-ui, sans-serif;
+  --font-admin: var(--font-inter), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--brand-bg);
+    color: var(--brand-text);
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--brand-bg);
+    color: var(--brand-text);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand-accent);
+    outline-offset: 2px;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-heading);
+}
+
+.font-admin {
+  font-family: var(--font-admin);
+}
+
+/* Native <dialog> modal scroll containment (Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background-color: rgba(37, 41, 35, 0.45);
+  backdrop-filter: blur(2px);
+}
+
+@starting-style {
+  dialog[open] {
+    opacity: 0;
+    transform: translateY(8px) scale(0.99);
+  }
+}
+
+/* Responsive Data Table container wrapper */
+.table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  container-type: inline-size;
+}
+
+.table-wrapper table {
+  border-collapse: separate;
+  border-spacing: 0;
+  width: 100%;
+}
+
+/* Print Styles for Quotations & Invoices */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-surface {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}

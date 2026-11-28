@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F7F5F0"/>
+  <rect x="32" y="32" width="736" height="536" rx="8" stroke="#E6DED1" stroke-width="2" fill="#FFFFFF"/>
+  <path d="M280 390L365 290L435 365L490 315L550 390H280Z" fill="#E6DED1"/>
+  <circle cx="345" cy="245" r="24" fill="#B18C62" fill-opacity="0.35"/>
+  <text x="400" y="445" text-anchor="middle" fill="#777D75" font-family="sans-serif" font-size="18" letter-spacing="2">KR INTERIOR360</text>
+</svg>
